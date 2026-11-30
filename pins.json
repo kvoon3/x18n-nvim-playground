@@ -6,12 +6,12 @@
   },
   "unkernel": {
     "repo": "kvoon3/unkernel",
-    "commit": "c08e97791caedb084f9e78b7a5baec73d641a9ec",
+    "commit": "61519ce4e5ce3a34fe06d72844a40dbe188673da",
     "pnpm": "12.14.0"
   },
   "kernel": {
-    "release": "v0.2.0-261124-c08e977",
-    "sha256": "b11c542fbf1f84eafa50c0500b075a3a1978bf688d694c652e8e6822d8bfe43c"
+    "release": "v0.3.0-261129-61519ce",
+    "sha256": "041e9575851adc93bd7f3b99a7e5fb00cc94db88326bff521371262de22270e9"
   },
   "alpine": {
     "release": "v3.24",
