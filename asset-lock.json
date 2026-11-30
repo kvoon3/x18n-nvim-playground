@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "inputsSha256": "68005bd9c5114336d076f7b97f22ec497e1d6b8342c5c5f48507b34c992c8da7",
+  "inputsSha256": "ee7cfc5c6fb8043c8937231f1debe45f3668f70de0468359d8d2f4ab4b117cfe",
   "lspVersion": "0.1.13",
   "alpine": {
     "release": "v3.24",
@@ -211,10 +211,10 @@
         "sha256": "d3e30d012a3445222b0b4a28f1d4d97ce67387f8b48561921111696da174f0de"
       },
       {
-        "fileName": "zstd-libs-1.5.7-r2.apk",
+        "fileName": "zstd-libs-1.6.0-r1.apk",
         "repo": "main",
-        "bytes": 365383,
-        "sha256": "2bb5136c89f5b0bbe1554c8915a3b520d5aa63ae2a51d4d821eb81698db5a818"
+        "bytes": 337611,
+        "sha256": "923a9b5fffbc8272ce65b67fa7f768a9e3ea55c395b36030dc11635f29645eae"
       }
     ]
   },
@@ -233,8 +233,8 @@
       "kind": "apk-rest",
       "fileName": "apk-repo-rest.tar.gz",
       "guestName": "apk-repo-rest.tar.gz",
-      "bytes": 17116720,
-      "sha256": "20f626a700006e4d0344dee20d4a35db8821e0b3742dbf0cc1188a5c7f33b518",
+      "bytes": 17089071,
+      "sha256": "9c506a4b69e451d31387d5ad2d1eda7d9d90f63b73fcc7630d2dd5f138cb73c5",
       "members": [
         "ada-libs-4.0.0-r0.apk",
         "brotli-libs-1.2.1-r0.apk",
@@ -269,7 +269,7 @@
         "unibilium-2.1.2-r0.apk",
         "utf8proc-2.11.3-r0.apk",
         "zlib-1.4-r0.apk",
-        "zstd-libs-1.5.7-r2.apk"
+        "zstd-libs-1.6.0-r1.apk"
       ]
     },
     {

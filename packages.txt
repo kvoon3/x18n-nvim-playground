@@ -32,4 +32,4 @@ tree-sitter-vimdoc-4.1.0-r0.apk
 unibilium-2.1.2-r0.apk
 utf8proc-2.11.3-r0.apk
 zlib-1.4-r0.apk
-zstd-libs-1.5.7-r2.apk
+zstd-libs-1.6.0-r1.apk

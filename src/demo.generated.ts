@@ -4,8 +4,8 @@
 export const SITE = {
   "url": "/site.bin",
   "path": "demos/x18n/site.tar.gz",
-  "sha256": "5a142195a78b7d53beac0d1f771b3291a7ee3561cd524477fb9fcefd32874be8",
-  "size": 35056
+  "sha256": "cef71a98d00fddcda8e1db04469045dbe10400e1992c00c335f6b58d29e86415",
+  "size": 35044
 } as const;
 export const INSTALL = [
   {
@@ -17,8 +17,8 @@ export const INSTALL = [
   {
     "url": "/apk-repo-rest.bin",
     "path": "demos/x18n/apk-repo-rest.tar.gz",
-    "sha256": "20f626a700006e4d0344dee20d4a35db8821e0b3742dbf0cc1188a5c7f33b518",
-    "size": 17116720
+    "sha256": "9c506a4b69e451d31387d5ad2d1eda7d9d90f63b73fcc7630d2dd5f138cb73c5",
+    "size": 17089071
   },
   {
     "url": "/x18n-lsp.bin",
